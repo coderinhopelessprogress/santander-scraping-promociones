@@ -4,7 +4,7 @@ Este script accede al portal oficial de Banco Santander Argentina (www.santander
 
  Estructura del proyecto
 
-santander-scraping-promociones-27-septiembre/
+santander-scraping-promociones/
 ├── index.js
 ├── package.json
 ├── package-lock.json
@@ -46,17 +46,16 @@ Al inicio de index.js, el objeto CONFIG expone dos flags:
 6. Si un módulo termina vacío después de los reintentos y ya existe una versión previa del archivo en data/, se conserva la anterior en lugar de pisarla con un array vacío.
 7. Al final guarda los tres JSON, informa por consola la cantidad de ítems de cada uno y muestra un resumen. Si algún módulo falló, aparece una línea con la marca ⚠.
 
- Resultado de la última corrida (10/11/2026)
-- Promociones: 22 tarjetas candidatas detectadas, 17 promociones guardadas. La API de beneficios no fue identificada, por lo que se usó la extracción por DOM (respaldo).
-- Productos: 16 productos únicos procesados en las 6 categorías. Se descartaron 5 resultados que no eran productos: 4 títulos de sección ("Cuentas y Paquetes") en cuentas-y-tarjetas y 1 enlace que respondió con la página de error del sitio ("Parece que esta página se perdió") en préstamos. Las categorías prendarios y cuentas-y-paquetes no tienen links de detalle, por lo que se extrajeron sus tarjetas del hub.
+ Resultado de la última corrida (29/12/2026)
+- Promociones: 22 tarjetas candidatas detectadas, 19 promociones guardadas. La API de beneficios no fue identificada, por lo que se usó la extracción por DOM (respaldo).
+- Productos: 16 productos únicos procesados en las 6 categorías. Se descartaron 5 resultados que no eran productos: 4 títulos de sección ("Cuentas y Paquetes") en cuentas-y-tarjetas y 1 enlace que respondió con la página de error del sitio en préstamos. Las categorías prendarios y cuentas-y-paquetes no tienen links de detalle, por lo que se extrajeron sus tarjetas del hub.
 - Sucursales: 10 sucursales guardadas.
 - No hubo módulos con fallas (ninguna línea con ⚠).
 
- Cambios respecto a la entrega anterior (corrida del 02/11: 18 promociones, 15 productos, 10 sucursales)
-El sitio actualiza sus promociones y su catálogo periódicamente, así que es normal que las cantidades varíen entre corridas:
-- Las promociones pasaron de 18 a 17 por la rotación normal de beneficios.
-- Los productos pasaron de 15 a 16: "Súper Préstamo Personal", que en la corrida anterior había respondido con la página de error del sitio y fue descartado por el filtro, volvió a cargar correctamente.
-- Las sucursales se mantienen en 10.
+ Cambios respecto a la corrida del 10/11/2026 (17 promociones, 16 productos, 10 sucursales)
+El sitio actualiza sus promociones y su catálogo periódicamente, por lo que es normal que las cantidades varíen entre corridas:
+- Las promociones pasaron de 17 a 19.
+- Los productos se mantienen en 16 y las sucursales en 10.
 - No hubo cambios en el código (index.js).
 
  Módulos y decisiones técnicas
