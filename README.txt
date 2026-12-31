@@ -51,7 +51,7 @@ Al inicio de index.js, el objeto CONFIG expone dos flags:
 - Productos: 16 productos únicos procesados en las 6 categorías. Se descartaron 5 resultados que no eran productos: 4 títulos de sección ("Cuentas y Paquetes") en cuentas-y-tarjetas y 1 enlace que respondió con la página de error del sitio en préstamos. Las categorías prendarios y cuentas-y-paquetes no tienen links de detalle, por lo que se extrajeron sus tarjetas del hub.
 - Sucursales: 10 sucursales guardadas.
 - No hubo módulos con fallas (ninguna línea con ⚠).
-
+git add .
  Cambios respecto a la corrida del 29/12/2026 (19 promociones, 16 productos, 10 sucursales)
 - Las promociones pasaron de 19 a 16.
 - Los productos se mantienen en 16 y las sucursales en 10.
@@ -97,4 +97,4 @@ Los campos que el sitio no expone quedan en null.
  Pendientes / próximas mejoras (no bloqueantes para esta entrega)
 1. La API interna de beneficios no fue identificada en las corridas actuales, por lo que las promociones se obtienen por DOM. Si el sitio la expusiera, el script la usaría automáticamente.
 2. Obtener teléfono, horarios y coordenadas de las sucursales requeriría entrar al detalle individual de cada una.
-3. El listado de sucursales corresponde a las más cercanas que devuelve el sitio (10 por corrida), no a la red completa.
+3. El listado de sucursales corresponde a las más cercanas que devuelve el sitio (10 por corrida), no a la red completa. 
